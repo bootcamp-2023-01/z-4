@@ -1,0 +1,15 @@
+---
+title: "Untitled"
+format: html
+execute: 
+  echo: false
+  message: false
+  warning: false
+---
+
+
+```{r}
+library(tidyverse)
+
+2 + 6
+```
